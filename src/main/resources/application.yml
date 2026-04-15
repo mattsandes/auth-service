@@ -1,0 +1,14 @@
+spring:
+  application:
+    name:
+      auth-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/auth_database
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+jwt:
+  secret: dbdf8ab33859e4d817bbd8535b9b22714d900af35f6928125a3d4f048d6d3ec7
+  expiration: 86400000
